@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StopTock - Le Défi des 10 Secondes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./assets/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <div class="conteneur-jeu">
+        <h1>StopTock</h1>
+        <p class="sous-titre">Arrêtez le chrono exactement à 10.00 secondes !</p>
+        
+        <div class="temps-cible">Objectif : <span>10.00</span> secondes</div>
+        
+        <div class="affichage-temps" id="chronometre">0.00</div>
+        
+        <div class="message" id="messagePrincipal">Cliquez sur DÉMARRER pour commencer !</div>
+        
+        <button class="bouton-jeu" id="boutonAction">DÉMARRER LE JEU</button>
+        
+        <div class="affichage-score">
+            <h3>VOTRE SCORE</h3>
+            <div class="valeur-score" id="score">0.00</div>
+            <div id="messageResultat">En attente de votre clic...</div>
+            <div class="tentatives">Tentatives : <span id="tentatives">0</span></div>
+            <div class="record">Meilleur score : <span id="meilleurScore">0.00</span></div>
+        </div>
+        
+        <div class="instructions">
+            <h3>Comment jouer :</h3>
+            <ul>
+                <li>Cliquez sur "DÉMARRER LE JEU" pour lancer le décompte</li>
+                <li>Cliquez à nouveau sur le bouton pour arrêter le chronomètre</li>
+                <li>Essayez de vous arrêter le plus près possible de 10.00 secondes</li>
+                <li>Votre score montre votre précision (plus bas = mieux)</li>
+                <li>Appuyez sur ESPACE pour démarrer/arrêter</li>
+            </ul>
+        </div>
+        
+        <!-- BOUTON EN BAS -->
+        <button class="bouton-createur" id="boutonCreateur">
+            <i class="fas fa-user-circle"></i>
+            À propos du créateur
+        </button>
+    </div>
+
+    <!-- MODALE -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content">
+            <button class="btn-fermer" id="btnFermer">&times;</button>
+            
+            <div class="profile-header">
+                <div class="profile-icon">
+                    <i class="fas fa-gamepad"></i>
+                </div>
+                <h2>Mosbehi Nour El Haq</h2>
+                <p>Créateur de StopTock<br>
+                Développeur passionné par la création de jeux web interactifs. J'aime créer des défis simples mais addictifs qui testent vos réflexes et votre précision.</p>
+            </div>
+            
+            <div class="contact-info">
+                <p><i class="fas fa-phone"></i> Téléphone : <span id="numeroTelephone">+216 58063186</span></p>
+            </div>
+            
+            <div class="social-links">
+                <a href="https://github.com/votreprofil" target="_blank" class="social-link">
+                    <div class="social-icon github">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <div class="social-text">
+                        <h3>GitHub</h3>
+                        <p>Voir mes projets</p>
+                    </div>
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+                
+                <a href="https://instagram.com/votreprofil" target="_blank" class="social-link">
+                    <div class="social-icon instagram">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <div class="social-text">
+                        <h3>Instagram</h3>
+                        <p>Suivez mes créations</p>
+                    </div>
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+                
+                <a href="https://facebook.com/votreprofil" target="_blank" class="social-link">
+                    <div class="social-icon facebook">
+                        <i class="fab fa-facebook"></i>
+                    </div>
+                    <div class="social-text">
+                        <h3>Facebook</h3>
+                        <p>Page officielle</p>
+                    </div>
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+                
+                <a href="https://linkedin.com/in/votreprofil" target="_blank" class="social-link">
+                    <div class="social-icon linkedin">
+                        <i class="fab fa-linkedin"></i>
+                    </div>
+                    <div class="social-text">
+                        <h3>LinkedIn</h3>
+                        <p>Profil professionnel</p>
+                    </div>
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+            </div>
+            
+            <div class="game-info">
+                <p><i class="fas fa-code"></i> StopTock v1.0 • Développé avec HTML5, CSS3 & JavaScript</p>
+                <p><i class="fas fa-heart"></i> Merci de jouer !</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
